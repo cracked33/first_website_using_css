@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header,
+.hero,
+.call-to-action {
+    max-width: 1024px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+header {
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #F9FAF8;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    margin-bottom: 40px;
+    padding: 10px 0;
+    gap: 50px;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero-left p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-left button {
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.section-container {
+    background: #F9FAF8;
+    color: #1F2937;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.info {
+    margin-bottom: 40px;
+}
+
+.info h2 {
+    font-size: 36px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.info-flex {
+    display: flex;
+    justify-content: space-evenly;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.info-text {
+    margin-top: 10px;
+    text-align: center;
+    width: 100px;
+}
+
+.testimonial {
+    background: #E5E7EB;
+}
+
+blockquote {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+blockquote p:last-child {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: bold;
+    text-align: right;
+    margin: 10px 40px;
+}
+
+.call-to-action {
+    background: #3882F6;
+    color: #E5E7EB;
+    justify-content: space-evenly;
+    margin: 100px auto;
+    padding: 40px 20px; 
+    border-radius: 10px;
+}
+
+.call-to-action-text h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.call-to-action button {
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border: 2px solid #E5E7EB;
+    border-radius: 5px;
+    padding: 5px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    padding: 20px;
+}
